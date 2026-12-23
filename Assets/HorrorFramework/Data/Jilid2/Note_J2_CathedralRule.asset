@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5ad5833bb5e48945bea63ad474bbed7, type: 3}
+  m_Name: Note_J2_CathedralRule
+  m_EditorClassIdentifier: 
+  noteId: j2_note_03
+  title: Protokol Katedral Putih
+  author: Aksa
+  bodyText: "PROSEDUR PENGAWASAN EMOSI:\n1. Para Pengawas tidak memburu bentuk fisik,
+    melainkan gejala emosi (gemetar, tangisan, keraguan).\n2. Menahan napas sementara
+    waktu dapat menekan gejala tersebut dari sensor Pengawas.\n3. Pintu di belakang
+    takhta altar DILARANG dibuka oleh siapa pun \u2014 bahkan oleh diriku sendiri."

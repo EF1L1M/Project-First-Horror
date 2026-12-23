@@ -14,6 +14,12 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) dan pe
 
 ---
 
+## [1.0.1] - 2026-12-23 (Hotfix & Pre-Built Unity 6 Scenes)
+
+### Fixed & Added
+- **Fix Kompilasi Unity 6 (`CS0103`):** Menambahkan `using HorrorFramework.Core;` di `HorrorAtmosphereController.cs` (terverifikasi 0 error & 0 warning pada `Assembly-CSharp.dll` dan `Assembly-CSharp-Editor.dll` di Unity `6000.0.23f1`).
+- **Pre-Built Trilogy Scenes & Baked Assets:** Menyertakan seluruh 5 scene terbangun (`TrilogyMainMenu`, `Jilid1_BengkelPorselen`, `Jilid2_ParaPenghuniBawahLantai`, `Jilid3_RumahTanpaDinding`, `HorrorPrototype`), data **Static Occlusion Culling** (`OcclusionCullingData.asset`), `HorrorAudioMixer.mixer`, `Jilid1/2/3VolumeProfile.asset`, `EditorBuildSettings.asset`, serta seluruh file `.meta` resmi Unity 6.
+
 ## [1.0.0] - 2026-12-23 (GOLD — Full Public Release)
 
 ### Released (Final Public Milestone)

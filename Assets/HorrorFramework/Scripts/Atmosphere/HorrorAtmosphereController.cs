@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 using HorrorFramework.AI;
+using HorrorFramework.Core;
 using HorrorFramework.Player;
 using HorrorFramework.Story;
 using HorrorFramework.Story.Jilid2;

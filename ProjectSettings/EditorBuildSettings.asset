@@ -6,6 +6,18 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/HorrorFramework/Scenes/TrilogyMainMenu.unity
+    guid: c06379c9a9413c74e8787b50643bbb89
+  - enabled: 1
+    path: Assets/HorrorFramework/Scenes/Jilid1_BengkelPorselen.unity
+    guid: ccedc6b73abdb3943aaf65287e6b2ef9
+  - enabled: 1
+    path: Assets/HorrorFramework/Scenes/Jilid2_ParaPenghuniBawahLantai.unity
+    guid: 06434cac9c19ed941a43a09c95cca5d6
+  - enabled: 1
+    path: Assets/HorrorFramework/Scenes/Jilid3_RumahTanpaDinding.unity
+    guid: 6211142849c585045a2198dda20f9681
+  - enabled: 1
     path: Assets/HorrorFramework/Scenes/HorrorPrototype.unity
     guid: cc0de34729a9fae46904785aa72ee88f
   m_configObjects: {}

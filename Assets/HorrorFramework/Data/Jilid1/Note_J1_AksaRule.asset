@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5ad5833bb5e48945bea63ad474bbed7, type: 3}
+  m_Name: Note_J1_AksaRule
+  m_EditorClassIdentifier: 
+  noteId: j1_note_01
+  title: Catatan Pemahat #1
+  author: Aksa
+  bodyText: "Nara,\n\nBagian yang layak hidup harus dipisahkan dari bagian yang memalukan.\nJangan
+    pernah biarkan suara gagap itu terdengar lagi di lantai satu.\nAku tidak akan
+    menyentuh kotoran itu dengan tanganku sendiri \u2014 kamulah yang harus memotongnya
+    agar tanganmu belajar menjadi bersih."
