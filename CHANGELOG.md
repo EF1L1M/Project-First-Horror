@@ -14,6 +14,21 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) dan pe
 
 ---
 
+## [1.0.0] - 2026-12-23 (GOLD — Full Public Release)
+
+### Released (Final Public Milestone)
+- **Rilis Publik Penuh Trilogi *Rumah Tanpa Dinding* (`v1.0.0` Gold):**
+  - Seluruh rangkaian **Jilid I: Bengkel Porselen**, **Jilid II: Para Penghuni Bawah Lantai**, **Jilid III: Rumah Tanpa Dinding (3 Ending + True Ending Kintsugi)**, **Trilogy Main Menu Hub**, dan **Sandbox Prototype** resmi dikunci ke versi produksi `1.0.0`.
+- **Halaman Toko, Trailer Storyboard, & Media Promosi (`StorePage/`):**
+  - `StorePage/STORE_PAGE_STEAM_ITCH.md`: salinan lengkap halaman toko dwibahasa (Indonesia & English), spesifikasi sistem 60+ FPS, tag genre, dan peringatan konten siap tempel untuk Steam & itch.io.
+  - `StorePage/TRAILER_SCRIPT_90S.md`: naskah & storyboard *Official Launch Trailer* 90 detik lengkap dengan timecode, gerakan kamera, dan pemetaan audio `.wav` asli proyek.
+  - `StorePage/index.html`: halaman toko & press kit HTML statis responsif siap hosting (GitHub Pages / itch.io).
+  - `StorePage/Media/`: Key Art resmi (`KeyArt_RumahTanpaDinding.png`) dan 3 screenshot promo tiap jilid (`Shot01_Jilid1_BengkelPorselen.png`, `Shot02_Jilid2_KatedralPutih.png`, `Shot03_Jilid3_RetakanEmas.png`).
+- **Pipeline Build Publik Final & Perekam Screenshot (`v1.0.0`):**
+  - **`Tools > Horror Game > Build Final Public Release (.exe + .zip) — v1.0.0 Gold`:** Kompilasi Windows 64-bit `.exe` + pengemasan otomatis `.itch.toml`, `README_PLAYER.txt`, dan arsip ZIP siap unggah (`RumahTanpaDinding_v1.0.0_Windows64.zip`).
+  - `ScreenshotCaptureHotkey.cs` (`[F12]` saat bermain) & `StoreMediaCaptureTool.cs` untuk menangkap screenshot gameplay resolusi penuh kapan saja.
+  - Catatan rilis final lengkap di `Distribution/RELEASE_NOTES_v1.0.0.md` dan skrip packaging `Distribution/package_release_zip.ps1`.
+
 ## [0.9.0-rc.1] - 2026-12-23 (RELEASE CANDIDATE — Standalone .exe QA, Branding & Steam/itch.io)
 
 ### Added

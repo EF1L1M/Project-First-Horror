@@ -61,7 +61,9 @@ Dokumen ini memetakan apa saja yang perlu ditambahkan pada setiap fase versi ber
 
 ---
 
-## `v1.0.0` — Gold / Full Public Release
+## `v1.0.0` — Gold / Full Public Release *(Status: RILIS PENUH — Arsip Tag `v1.0.0`)*
 *Target: Rilis resmi ke pemain.*
-- [ ] Build final Windows/Linux/Mac (sesuai target), catatan rilis lengkap di `CHANGELOG.md`, trailer/screenshot halaman toko, dan arsip tag Git `v1.0.0`.
-- [ ] Pasca-rilis: `v1.0.1` untuk hotfix bug cepat, `v1.1.0` untuk konten tambahan (mis. Mode Nightmare / Chapter DLC / Speedrun Timer).
+- [x] **Build Publik Final (`.exe` + `.zip`):** Menu 1-klik `Build Final Public Release (.exe + .zip) — v1.0.0 Gold` di `ReleaseCandidateBuildTool.cs` + `Distribution/package_release_zip.ps1`.
+- [x] **Halaman Toko, Trailer & Media Promosi (`StorePage/`):** `STORE_PAGE_STEAM_ITCH.md`, `TRAILER_SCRIPT_90S.md`, `index.html` (Press Kit), Key Art + 3 Promo Screenshots di `StorePage/Media/`, serta perekam screenshot `[F12]`.
+- [x] **Catatan Rilis Final & Arsip Tag `v1.0.0`:** `Distribution/RELEASE_NOTES_v1.0.0.md`, pembaruan penuh `CHANGELOG.md`/`README.md`/`GameVersion.cs`, dan arsip tag Git `v1.0.0` di GitHub.
+- [ ] **Pasca-rilis (Opsional):** `v1.0.1` untuk hotfix cepat dari masukan pemain publik, `v1.1.0` untuk konten tambahan (Mode Nightmare / Speedrun Timer / Chapter DLC).

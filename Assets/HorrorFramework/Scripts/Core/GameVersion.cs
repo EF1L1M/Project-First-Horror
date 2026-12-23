@@ -6,17 +6,17 @@ namespace HorrorFramework.Core
     /// </summary>
     public static class GameVersion
     {
-        public const int Major = 0;
-        public const int Minor = 9;
+        public const int Major = 1;
+        public const int Minor = 0;
         public const int Patch = 0;
-        public const string PreRelease = "rc.1";
+        public const string PreRelease = "";
 
         /// <summary>
         /// Increment when GameSaveData fields break backwards compatibility.
         /// </summary>
         public const int SaveSchemaVersion = 2;
 
-        public const string StageLabel = "Release Candidate - Standalone .exe QA, Splash/Warning/Credits & Steam/itch.io Ready";
+        public const string StageLabel = "Gold - Full Public Release";
 
         public static string SemanticVersion =>
             string.IsNullOrEmpty(PreRelease)

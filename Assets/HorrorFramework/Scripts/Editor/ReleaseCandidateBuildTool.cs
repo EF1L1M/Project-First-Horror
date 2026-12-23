@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.IO.Compression;
 using System.Text;
 using UnityEditor;
 using UnityEditor.Build;
@@ -41,8 +42,19 @@ namespace HorrorFramework.EditorTools
                 "OK");
         }
 
+        [MenuItem("Tools/Horror Game/Build Final Public Release (.exe + .zip) — v1.0.0 Gold", priority = -6)]
+        public static void BuildFinalPublicGoldRelease()
+        {
+            BuildStandaloneWindowsInternal(createReleaseZip: true);
+        }
+
         [MenuItem("Tools/Horror Game/Build Standalone Windows (.exe) — Release Candidate", priority = -4)]
         public static void BuildStandaloneWindowsReleaseCandidate()
+        {
+            BuildStandaloneWindowsInternal(createReleaseZip: false);
+        }
+
+        private static void BuildStandaloneWindowsInternal(bool createReleaseZip)
         {
             // Step 1: Ensure all 5 scenes are freshly built & registered if missing
             if (EditorBuildSettings.scenes == null || EditorBuildSettings.scenes.Length < 4)
@@ -102,13 +114,30 @@ namespace HorrorFramework.EditorTools
             if (report.summary.result == BuildResult.Succeeded)
             {
                 PackageDistributionFiles(projectRoot, outDir);
+
+                string zipInfo = string.Empty;
+                if (createReleaseZip)
+                {
+                    string zipPath = Path.Combine(projectRoot, "Builds", $"RumahTanpaDinding_{GameVersion.DisplayVersion}_Windows64.zip");
+                    try
+                    {
+                        if (File.Exists(zipPath)) File.Delete(zipPath);
+                        ZipFile.CreateFromDirectory(outDir, zipPath, System.IO.Compression.CompressionLevel.Optimal, includeBaseDirectory: false);
+                        zipInfo = $"\nArsip ZIP Publik Siap Upload:\n{zipPath}";
+                    }
+                    catch (Exception zex)
+                    {
+                        Debug.LogWarning($"[ReleaseCandidateBuildTool] ZIP creation skipped: {zex.Message}");
+                    }
+                }
+
                 EditorUtility.RevealInFinder(exePath);
                 EditorUtility.DisplayDialog(
-                    $"Build .exe Selesai — {GameVersion.DisplayVersion}",
+                    $"Build Publik Selesai — {GameVersion.DisplayVersion}",
                     $"Standalone Windows 64-bit berhasil dibangun!\n\n" +
                     $"File: {exePath}\n" +
                     $"Ukuran: {report.summary.totalSize / (1024f * 1024f):F1} MB\n" +
-                    $"Durasi: {report.summary.totalTime.TotalSeconds:F1} detik\n\n" +
+                    $"Durasi: {report.summary.totalTime.TotalSeconds:F1} detik{zipInfo}\n\n" +
                     $"File distribusi itch.io (.itch.toml) & README_PLAYER.txt telah ikut disalin ke folder build.\n" +
                     $"Laporan QA: {reportPath}",
                     "Mantap!");
