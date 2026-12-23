@@ -1,0 +1,13 @@
+# itch.io desktop app & Butler launch manifest for Rumah Tanpa Dinding (Windows 64-bit)
+# Docs: https://itch.io/docs/itch/integrating/manifest.html
+
+[[actions]]
+name = "play"
+path = "RumahTanpaDinding.exe"
+platform = "windows"
+scope = "profile:me"
+
+[[actions]]
+name = "playtest_guide"
+path = "README_PLAYER.txt"
+platform = "windows"
